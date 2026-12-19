@@ -8,7 +8,7 @@ const executablePath = [
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
   chromium.executablePath(),
 ].filter(Boolean).find(path => fs.existsSync(path))
-const total = Number(process.env.SLIDES || 9)
+const total = Number(process.env.SLIDES || 10)
 const mode = process.env.MODE || 'shots'
 
 fs.mkdirSync('exports', { recursive: true })
