@@ -50,12 +50,12 @@ else if (mode === 'metrics') {
         title: rect('.slidev-page-active .ch-title'),
         body: rect('.slidev-page-active .ch-body'),
         grid: rect('.slidev-page-active .ch-problem__grid, .slidev-page-active .aud-grid, .slidev-page-active .sol-grid'),
-        card: rect('.slidev-page-active .pain-card, .slidev-page-active .aud-line'),
-        content: rect('.slidev-page-active .aud-line p'),
+        card: rect('.slidev-page-active .pain-card, .slidev-page-active .aud-card'),
+        content: rect('.slidev-page-active .aud-card__value'),
         insight: rect('.slidev-page-active .ch-insight'),
-        panel: rect('.slidev-page-active .sol-grid figure'),
-        list: rect('.slidev-page-active .steps'),
-        foot: rect('.slidev-page-active .sol-grid figcaption'),
+        panel: rect('.slidev-page-active .value-panel'),
+        list: rect('.slidev-page-active .sol-steps'),
+        foot: rect('.slidev-page-active .value-panel__foot'),
       }
     })
     console.log(`--- slide ${no} ---`)
