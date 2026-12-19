@@ -1,0 +1,7 @@
+node_modules
+dist
+.slidev
+*.local
+slides-export.pdf
+slides-export-notes.pdf
+exports
