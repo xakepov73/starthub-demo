@@ -421,7 +421,7 @@ layout: ch-cjm
 
 <ChromeHeader index="07" />
 <div class="ch-body">
-  <h1 class="ch-title">Первые инвестиции <span>глазами основателя</span></h1>
+  <h1 class="ch-title">Мой путь <span>как клиента</span></h1>
   <p class="ch-lede">У команды есть прототип. Основатель ищет деньги на пилот и впервые ведёт переговоры с инвесторами.</p>
   <div class="cjm-table">
     <div class="cjm-row cjm-row--stage">
@@ -441,6 +441,28 @@ layout: ch-cjm
       <div class="cjm-cell"><span aria-hidden="true">🙂</span>Надежда</div>
       <div class="cjm-cell"><span aria-hidden="true">😬</span>Волнение</div>
       <div class="cjm-cell"><span aria-hidden="true">😄</span>Ясность</div>
+      <svg class="cjm-curve" viewBox="0 0 810 40" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="cjm-emotion-scale" gradientUnits="userSpaceOnUse" x1="67.5" y1="0" x2="742.5" y2="0">
+            <stop offset="0" stop-color="#e33446" />
+            <stop offset=".2" stop-color="#f37036" />
+            <stop offset=".4" stop-color="#eaa315" />
+            <stop offset=".6" stop-color="#a2bd22" />
+            <stop offset=".8" stop-color="#44b755" />
+            <stop offset="1" stop-color="#00985a" />
+          </linearGradient>
+        </defs>
+        <path d="M67.5 30 C112.5 30 157.5 18 202.5 18 S292.5 26 337.5 26 S427.5 12 472.5 12 S562.5 22 607.5 22 S697.5 9 742.5 9 H777" stroke="url(#cjm-emotion-scale)" stroke-width="4" stroke-linecap="round" fill="none" />
+        <g fill="url(#cjm-emotion-scale)" stroke="white" stroke-width="2">
+          <circle cx="67.5" cy="30" r="6" />
+          <circle cx="202.5" cy="18" r="6" />
+          <circle cx="337.5" cy="26" r="6" />
+          <circle cx="472.5" cy="12" r="6" />
+          <circle cx="607.5" cy="22" r="6" />
+          <circle cx="742.5" cy="9" r="6" />
+        </g>
+        <path d="M775 1 L791 9 L775 17 Z" fill="#00985a" />
+      </svg>
     </div>
     <div class="cjm-row cjm-row--result">
       <div class="cjm-label">Мой<br>результат</div>

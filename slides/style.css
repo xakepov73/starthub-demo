@@ -259,17 +259,18 @@
 /* Founder journey */
 .ch-cjm .ch-body {padding-inline: 30px}
 .cjm-table {
+  --cjm-label-width: 110px;
   margin-top: 20px;
   flex: 1;
   display: grid;
-  grid-template-rows: 1fr 1.35fr 1.15fr;
+  grid-template-rows: 96px 1fr 105px;
   background: white;
   border-radius: 18px;
   overflow: hidden;
 }
 .cjm-row {
   display: grid;
-  grid-template-columns: 110px repeat(6, minmax(0, 1fr));
+  grid-template-columns: var(--cjm-label-width) repeat(6, minmax(0, 1fr));
   font-weight: 800;
   text-align: center;
   line-height: 1.23;
@@ -304,10 +305,18 @@
   color: var(--ch-mint);
   letter-spacing: .02em;
 }
-.cjm-row--emotion {font-size: 16px;letter-spacing: -.03em}
+.cjm-row--emotion {position: relative;font-size: 16px;letter-spacing: -.03em}
+.cjm-row--emotion .cjm-cell {padding-bottom: 39px}
+.cjm-curve {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  width: calc(100% - var(--cjm-label-width));
+  height: 40px;
+}
 .cjm-row--emotion span {
   font: 51px/1.15 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 .cjm-row--result {
   font-size: 16px;
