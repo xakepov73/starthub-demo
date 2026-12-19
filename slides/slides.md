@@ -654,35 +654,34 @@ layout: ch-team
   </div>
   <div class="team-grid">
     <article class="team-member">
-      <h2>Александр</h2>
+      <h2>Александр <ph-code-block-duotone aria-hidden="true" /></h2>
       <p>Технический эксперт</p>
     </article>
     <article class="team-member">
-      <h2>Татьяна</h2>
+      <h2>Татьяна <ph-target-duotone aria-hidden="true" /></h2>
       <p>Product Owner</p>
     </article>
     <article class="team-member">
-      <h2>Антон</h2>
+      <h2>Антон <ph-kanban-duotone aria-hidden="true" /></h2>
       <p>Project Manager</p>
     </article>
     <article class="team-member">
-      <h2>Александра</h2>
+      <h2>Александра <ph-megaphone-duotone aria-hidden="true" /></h2>
       <p>Маркетинговый аналитик</p>
     </article>
     <article class="team-member">
-      <h2>Кирилл</h2>
+      <h2>Кирилл <ph-chart-line-up-duotone aria-hidden="true" /></h2>
       <p>Финансовый аналитик</p>
     </article>
     <article class="team-member">
-      <h2>Павел</h2>
-      <p>Системный аналитик</p>
-      <small>Помогает с бизнес-анализом</small>
+      <h2>Павел <ph-palette-duotone aria-hidden="true" /></h2>
+      <p>Дизайнер</p>
     </article>
   </div>
 </div>
 
 <!--
-Александр отвечает за техническую часть, Татьяна развивает продукт, Антон управляет проектом. Александра отвечает за маркетинговый анализ, Кирилл за финансовый, а Павел за системный анализ. Павел также помогает с бизнес-анализом.
+Александр отвечает за техническую часть, Татьяна развивает продукт, Антон управляет проектом. Александра занимается маркетинговым анализом, Кирилл — финансовым. Павел отвечает за дизайн СтартХаба.
 -->
 
 ---

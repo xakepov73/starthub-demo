@@ -576,7 +576,7 @@
   border: 1px solid var(--ch-line);
   padding: 0 12px;
 }
-.team-member {padding: 39px 20px 0 24px;position: relative}
+.team-member {padding: 0 20px 0 24px;position: relative;display: flex;flex-direction: column;justify-content: center}
 .team-member:nth-child(n+4) {border-top: 1px solid var(--ch-line)}
 .team-member:not(:nth-child(3n))::after {
   position: absolute;
@@ -587,6 +587,6 @@
   width: 1px;
   background: var(--ch-line);
 }
-.team-member h2 {font-size: 26px;color: var(--brand)}
+.team-member h2 {display: flex;align-items: center;gap: 10px;font-size: 26px;color: var(--brand)}
+.team-member h2 svg {width: 33px;height: 33px}
 .team-member p {font-size: 17px;line-height: 1.4;font-weight: 650;margin-top: 6px}
-.team-member small {font-size: 14px;color: var(--ch-muted);display: block;margin-top: 3px}
