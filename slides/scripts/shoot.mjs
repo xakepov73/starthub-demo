@@ -8,8 +8,10 @@ const executablePath = [
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
   chromium.executablePath(),
 ].filter(Boolean).find(path => fs.existsSync(path))
-const total = Number(process.env.SLIDES || 8)
+const total = Number(process.env.SLIDES || 9)
 const mode = process.env.MODE || 'shots'
+
+fs.mkdirSync('exports', { recursive: true })
 
 const browser = await chromium.launch({
   headless: true,
@@ -48,12 +50,12 @@ else if (mode === 'metrics') {
         title: rect('.slidev-page-active .ch-title'),
         body: rect('.slidev-page-active .ch-body'),
         grid: rect('.slidev-page-active .ch-problem__grid, .slidev-page-active .aud-grid, .slidev-page-active .sol-grid'),
-        card: rect('.slidev-page-active .pain-card, .slidev-page-active .aud-card'),
-        content: rect('.slidev-page-active .aud-card__value'),
+        card: rect('.slidev-page-active .pain-card, .slidev-page-active .aud-line'),
+        content: rect('.slidev-page-active .aud-line p'),
         insight: rect('.slidev-page-active .ch-insight'),
-        panel: rect('.slidev-page-active .value-panel'),
-        list: rect('.slidev-page-active .value-panel__list'),
-        foot: rect('.slidev-page-active .value-panel__foot'),
+        panel: rect('.slidev-page-active .sol-grid figure'),
+        list: rect('.slidev-page-active .steps'),
+        foot: rect('.slidev-page-active .sol-grid figcaption'),
       }
     })
     console.log(`--- slide ${no} ---`)
