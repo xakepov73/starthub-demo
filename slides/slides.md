@@ -421,95 +421,71 @@ layout: ch-cjm
 
 <ChromeHeader index="07" />
 <div class="ch-body">
-  <div class="cjm-head">
-    <div class="cjm-head__main">
-      <p class="ch-kicker">Банковская платформа · путь основателя</p>
-      <h1 class="ch-title cjm-title">Первые инвестиции <span class="accent">глазами основателя</span></h1>
-      <p class="ch-lede cjm-lede">У команды есть прототип. Основатель ищет деньги на пилот и впервые ведёт переговоры с инвесторами.</p>
-    </div>
-    <span class="cjm-badge">Гипотеза для проверки на интервью</span>
-  </div>
+  <h1 class="ch-title">Первые инвестиции <span>глазами основателя</span></h1>
+  <p class="ch-lede">У команды есть прототип. Основатель ищет деньги на пилот и впервые ведёт переговоры с инвесторами.</p>
   <div class="cjm-table">
-    <div class="cjm-header">
-      <div class="cjm-header__label">Этап пути →</div>
-      <div class="cjm-stage"><span>01</span>Поиск денег</div>
-      <div class="cjm-stage"><span>02</span>Регистрация</div>
-      <div class="cjm-stage"><span>03</span>Подготовка</div>
-      <div class="cjm-stage"><span>04</span>Выбор инвестора</div>
-      <div class="cjm-stage"><span>05</span>Переговоры</div>
-      <div class="cjm-stage"><span>06</span>Условия сделки</div>
-    </div>
-    <div class="cjm-row cjm-row--do">
-      <div class="cjm-row__label">Что я делаю</div>
-      <div class="cjm-cell">Считаю расходы на пилот и свои резервы.</div>
-      <div class="cjm-cell">Создаю профиль проекта, указываю стадию и сумму.</div>
-      <div class="cjm-cell">Загружаю расчёты и обсуждаю прогноз с экспертом.</div>
-      <div class="cjm-cell">Сравниваю интересы, опыт и критерии инвесторов.</div>
-      <div class="cjm-cell">Отправляю предложение. На встрече записываю вопросы инвестора.</div>
-      <div class="cjm-cell">Обсуждаю долю, права на продукт и условия выхода с юристом.</div>
-    </div>
-    <div class="cjm-row cjm-row--worry">
-      <div class="cjm-row__label">Что меня беспокоит</div>
-      <div class="cjm-cell">Как понять, сколько денег мне нужно привлечь?</div>
-      <div class="cjm-cell">Придётся ли открывать счёт? Кто увидит мои данные?</div>
-      <div class="cjm-cell">Чем подтвердить прогноз продаж, если у меня только прототип?</div>
-      <div class="cjm-cell">Кто готов вложиться на стадии прототипа?</div>
-      <div class="cjm-cell">Что показать инвестору и какие данные пока оставить при себе?</div>
-      <div class="cjm-cell">Как изменится мой контроль над проектом после сделки?</div>
+    <div class="cjm-row cjm-row--stage">
+      <div class="cjm-label">Этап<br>пути</div>
+      <div class="cjm-cell"><span>01</span>Поиск денег</div>
+      <div class="cjm-cell"><span>02</span>Регистрация</div>
+      <div class="cjm-cell"><span>03</span>Подготовка</div>
+      <div class="cjm-cell"><span>04</span>Выбор инвестора</div>
+      <div class="cjm-cell"><span>05</span>Переговоры</div>
+      <div class="cjm-cell"><span>06</span>Условия сделки</div>
     </div>
     <div class="cjm-row cjm-row--emotion">
-      <div class="cjm-row__label">Эмоции</div>
-      <div class="cjm-emotions">
-        <div class="cjm-emotions__labels">
-          <span>Тревога</span>
-          <span>Осторожность</span>
-          <span>Сомнение</span>
-          <span>Надежда</span>
-          <span>Волнение</span>
-          <span>Ясность</span>
-        </div>
-        <svg viewBox="0 0 800 30" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M66.7 21C110 21 156 15 200 15S290 22 333.3 22S423 11 466.7 11S555 19 600 19S690 8 733.3 7" />
-          <circle cx="66.7" cy="21" r="3.2" />
-          <circle cx="200" cy="15" r="3.2" />
-          <circle cx="333.3" cy="22" r="3.2" />
-          <circle cx="466.7" cy="11" r="3.2" />
-          <circle cx="600" cy="19" r="3.2" />
-          <circle cx="733.3" cy="7" r="3.2" />
-        </svg>
-      </div>
-    </div>
-    <div class="cjm-row cjm-row--help">
-      <div class="cjm-row__label">Как помогает платформа</div>
-      <div class="cjm-cell">Калькулятор показывает, на что хватит своих денег и сколько не хватает на пилот.</div>
-      <div class="cjm-cell">В анкете видны условия обслуживания, доступы к данным и баллы на консультации.</div>
-      <div class="cjm-cell">ИИ отмечает допущения в модели. Эксперт за баллы помогает проверить расчёты.</div>
-      <div class="cjm-cell">Каталог объясняет совпадения по отрасли, стадии и сумме. В профиле виден опыт инвестора.</div>
-      <div class="cjm-cell">Сервис сверяет заявку с требованиями и собирает список доработок по заметкам со встречи.</div>
-      <div class="cjm-cell">Проверенный юрист разбирает проект договора и помогает составить список правок.</div>
+      <div class="cjm-label">Эмоции</div>
+      <div class="cjm-cell"><span aria-hidden="true">😟</span>Тревога</div>
+      <div class="cjm-cell"><span aria-hidden="true">🧐</span>Осторожность</div>
+      <div class="cjm-cell"><span aria-hidden="true">🤔</span>Сомнение</div>
+      <div class="cjm-cell"><span aria-hidden="true">🙂</span>Надежда</div>
+      <div class="cjm-cell"><span aria-hidden="true">😬</span>Волнение</div>
+      <div class="cjm-cell"><span aria-hidden="true">😄</span>Ясность</div>
     </div>
     <div class="cjm-row cjm-row--result">
-      <div class="cjm-row__label">Мой результат</div>
-      <div class="cjm-cell">Знаю сумму и могу объяснить, на что она пойдёт.</div>
-      <div class="cjm-cell">Профиль готов. Знаю, что увидят другие участники.</div>
-      <div class="cjm-cell">Отделяю факты от прогнозов. Знаю, что нужно проверить.</div>
-      <div class="cjm-cell">Выбираю, кому писать и какие материалы нужны.</div>
-      <div class="cjm-cell">Понимаю, что уточнить и когда вернуться с ответом.</div>
-      <div class="cjm-cell">Решаю, подписать договор, обсудить правки или отказаться.</div>
+      <div class="cjm-label">Мой<br>результат</div>
+      <div class="cjm-cell">Знаю, сколько нужно на пилот</div>
+      <div class="cjm-cell">Мой профиль готов</div>
+      <div class="cjm-cell">Отличаю факты от прогнозов</div>
+      <div class="cjm-cell">Знаю, кому отправить заявку</div>
+      <div class="cjm-cell">Знаю, что уточнить и когда ответить</div>
+      <div class="cjm-cell">Решаю, подписать ли договор</div>
     </div>
-  </div>
-  <div class="cjm-branches">
-    <div class="cjm-branches__label">Если путь меняется</div>
-    <div class="cjm-branch"><h4>Нет совпадений</h4><p>Сохраняю поиск или рассматриваю грант.</p></div>
-    <div class="cjm-branch"><h4>Получил отказ</h4><p>Уточняю причину и возвращаюсь к шагу 3 или 4.</p></div>
-    <div class="cjm-branch"><h4>Не подходят условия</h4><p>Предлагаю правки или прекращаю переговоры.</p></div>
   </div>
 </div>
 
 <!--
-CJM — гипотеза для проверки на интервью, а не финальный процесс.
-Эмоциональная траектория: тревога → осторожность → сомнение → надежда → волнение → ясность.
-На интервью проверяем, где основатель теряет энергию и какие сервисы платформы действительно нужны.
+Путь основателя пока остаётся гипотезой. На интервью проверяем, на каком этапе основателю сложнее всего и какая помощь ему нужна.
+
+**1. Поиск денег**
+
+Считаю расходы на пилот и свои резервы. Как понять, сколько денег мне нужно привлечь? Калькулятор показывает, на что хватит своих денег и сколько не хватает на пилот. Знаю сумму и могу объяснить, на что она пойдёт.
+
+**2. Регистрация**
+
+Создаю профиль проекта, указываю стадию и сумму. Придётся ли открывать счёт? Кто увидит мои данные? В анкете видны условия обслуживания, доступы к данным и баллы на консультации. Профиль готов. Знаю, что увидят другие участники.
+
+**3. Подготовка**
+
+Загружаю расчёты и обсуждаю прогноз с экспертом. Чем подтвердить прогноз продаж, если у меня только прототип? ИИ отмечает допущения в модели. Эксперт за баллы помогает проверить расчёты. Отделяю факты от прогнозов. Знаю, что нужно проверить.
+
+**4. Выбор инвестора**
+
+Сравниваю интересы, опыт и критерии инвесторов. Кто готов вложиться на стадии прототипа? Каталог объясняет совпадения по отрасли, стадии и сумме. В профиле виден опыт инвестора. Выбираю, кому писать и какие материалы нужны.
+
+**5. Переговоры**
+
+Отправляю предложение. На встрече записываю вопросы инвестора. Что показать инвестору и какие данные пока оставить при себе? Сервис сверяет заявку с требованиями и собирает список доработок по заметкам со встречи. Понимаю, что уточнить и когда вернуться с ответом.
+
+**6. Условия сделки**
+
+Обсуждаю долю, права на продукт и условия выхода с юристом. Как изменится мой контроль над проектом после сделки? Проверенный юрист разбирает проект договора и помогает составить список правок. Решаю, подписать договор, обсудить правки или отказаться.
+
+**Если путь меняется**
+
+- **Нет совпадений.** Сохраняю поиск или рассматриваю грант.
+- **Получил отказ.** Уточняю причину и возвращаюсь к шагу 3 или 4.
+- **Не подходят условия.** Предлагаю правки или прекращаю переговоры.
 -->
 
 ---
@@ -649,32 +625,36 @@ layout: ch-team
 
 <ChromeHeader index="09" />
 <div class="ch-body">
-  <div class="team-head">
-    <h1 class="ch-title">Команда СтартХаба</h1>
-  </div>
+  <h1 class="ch-title">Команда <span>СтартХаба</span></h1>
   <div class="team-grid">
     <article class="team-member">
-      <h2>Александр <ph-code-block-duotone aria-hidden="true" /></h2>
+      <ph-code-block-duotone aria-hidden="true" />
+      <h2>Александр</h2>
       <p>Технический эксперт</p>
     </article>
     <article class="team-member">
-      <h2>Татьяна <ph-target-duotone aria-hidden="true" /></h2>
+      <ph-target-duotone aria-hidden="true" />
+      <h2>Татьяна</h2>
       <p>Product Owner</p>
     </article>
     <article class="team-member">
-      <h2>Антон <ph-kanban-duotone aria-hidden="true" /></h2>
+      <ph-kanban-duotone aria-hidden="true" />
+      <h2>Антон</h2>
       <p>Project Manager</p>
     </article>
     <article class="team-member">
-      <h2>Александра <ph-megaphone-duotone aria-hidden="true" /></h2>
+      <ph-megaphone-duotone aria-hidden="true" />
+      <h2>Александра</h2>
       <p>Маркетинговый аналитик</p>
     </article>
     <article class="team-member">
-      <h2>Кирилл <ph-chart-line-up-duotone aria-hidden="true" /></h2>
+      <ph-chart-line-up-duotone aria-hidden="true" />
+      <h2>Кирилл</h2>
       <p>Финансовый аналитик</p>
     </article>
     <article class="team-member">
-      <h2>Павел <ph-palette-duotone aria-hidden="true" /></h2>
+      <ph-palette-duotone aria-hidden="true" />
+      <h2>Павел</h2>
       <p>Дизайнер</p>
     </article>
   </div>
